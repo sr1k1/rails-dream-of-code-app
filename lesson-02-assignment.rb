@@ -29,4 +29,4 @@ MentorEnrollmentAssignment.create(mentor_id: 11, enrollment_id: 91)
 # and I'm thinking about creating an app where a user logs on, creates
 # an account, and maybe embarks on a game-like or text-based adventure?
 # Depending on what the rest of this course is like, maybe I'll flesh this
-# idea out more!
+# idea out more! Added something extra to try to push to the right place
