@@ -12,4 +12,8 @@ class Enrollment < ApplicationRecord
 
     return enrolled_date > course_deadline
   end
+
+  def get_student_name
+    "#{self.student.first_name} #{self.student.last_name}"
+  end
 end
