@@ -11,7 +11,7 @@
 
 <ul>
     <% @upcoming_trimester.courses.each do |course| %>
-        <li><a href=""><%= course.coding_class.title%></a></li>
+        <li><a href=<%= "../courses/#{course.id}" %>><%= course.coding_class.title%></a></li>
 
     <% end %>
 </ul>
