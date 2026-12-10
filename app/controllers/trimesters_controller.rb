@@ -5,6 +5,13 @@ class TrimestersController < ApplicationController
   end
 
   def show
+    @trimester = Trimester.find_by(id: params[:id])
+  end
+
+  def edit
+  end
+
+  def update
   end
 
 end

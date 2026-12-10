@@ -8,11 +8,12 @@ Rails.application.routes.draw do
     resources :submissions
   end
   resources :coding_classes
+  resources :trimesters
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
-  # Trimester Routes
-  get "/trimesters", to: "trimesters#index"
-  get "/trimesters/:id", to: "trimesters#show"
+  # # Trimester Routes
+  # get "/trimesters", to: "trimesters#index"
+  # get "/trimesters/:id", to: "trimesters#show"
 
   # Dashboard Routes
   get "/dashboard", to: "admin_dashboard#index"
