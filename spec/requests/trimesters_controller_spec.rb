@@ -44,7 +44,7 @@ RSpec.describe "Trimesters", type: :request do
     it 'returns a page containing application deadline label' do
       get "/trimesters/1/edit"
       expect(response.body).to include("<label")
-      expect(response.body).to include('for="application_deadline"')
+      expect(response.body).to include('for="trimester_application_deadline"')
     end
   end
 
