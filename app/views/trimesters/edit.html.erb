@@ -1,0 +1,7 @@
+<h1>hello</h1>
+
+<%= form_with model: @trimester do |form| %>
+    <%= form.label :application_deadline, "Change application deadline:" %>
+    <%= form.text_field :application_deadline %>
+    <%= form.submit "Submit" %>
+<% end %>

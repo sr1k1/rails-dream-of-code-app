@@ -13,12 +13,12 @@
 
   <div>
     <%= form.label :coding_class_id, style: "display: block" %>
-    <%= form.text_field :coding_class_id %>
+    <%= form.select :coding_class_id, CodingClass.all.map { |cls| [cls.title, cls.id] } %>
   </div>
 
   <div>
     <%= form.label :trimester_id, style: "display: block" %>
-    <%= form.text_field :trimester_id %>
+    <%= form.select :trimester_id, Trimester.all.map {|tmt| [tmt.display_name, tmt.id]}%>
   </div>
 
   <div>
