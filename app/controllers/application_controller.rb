@@ -17,10 +17,10 @@ class ApplicationController < ActionController::Base
   end
 
   def require_student
-    if session [:role] != 'student'
+    if session[:role] != 'student'
       flash[:alert] = 'You do not have access to that page'
       redirect_to root_path
     end
   end
-  
+
 end
