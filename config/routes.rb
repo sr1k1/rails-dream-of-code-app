@@ -15,6 +15,12 @@ Rails.application.routes.draw do
   # get "/trimesters", to: "trimesters#index"
   # get "/trimesters/:id", to: "trimesters#show"
 
+
+  # Authentication Session
+  get 'login', to: 'sessions#new'
+  post 'login', to: 'sessions#create'
+  delete 'logout', to: 'sessions#destroy'
+
   # Dashboard Routes
   get "/dashboard", to: "admin_dashboard#index"
 
