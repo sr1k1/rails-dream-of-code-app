@@ -4,6 +4,10 @@
 `http://localhost/coding_classes`
 `http://localhost/enrollments`
 `http://localhost/students`
+`http://localhost/trimesters`
+`http://localhost/lessons`
+`http://localhost/courses`
+`http://localhost/courses/id/submissions`
 
 
 ## Instructions
