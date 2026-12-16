@@ -1,5 +1,5 @@
 class TrimestersController < ApplicationController
-  before_action :require_admin, only: [ :create, :update, :destroy, :edit]
+  before_action :require_admin, only: [ :update, :edit]
 
   def index
     @trimesters = Trimester.all
