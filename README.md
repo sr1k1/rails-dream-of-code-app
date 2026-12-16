@@ -1,5 +1,12 @@
 # How to set up this project
 
+## Routes to this Project
+`http://localhost/coding_classes`
+`http://localhost/enrollments`
+`http://localhost/students`
+
+
+## Instructions
 1. Follow the instructions in Lesson 1 to set up your machine with Ruby and Rails.
 2. Once you've verified both Ruby and Rails are installed properly, fork this repository and then clone your fork to your source directory (wherever you keep your source code.)
 3. In a terminal window, navigate to the root directory of the project and run
